@@ -1,0 +1,6 @@
+{
+  "id": "academy",
+  "harness": "https://github.com/Alartist40/mazzaroth-harness",
+  "entry": "src/AcademyWorkspace.tsx",
+  "updated": "2026-12-09"
+}
