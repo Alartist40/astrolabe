@@ -1,6 +1,6 @@
-# Mazzaroth Module: `academy`
+# Mazzaroth Pillar: `astrolabe`
 
-Standalone module repository for the [Mazzaroth Offline Harness Suite](https://github.com/Alartist40/mazzaroth-harness).
+Official standalone module repository for the [Mazzaroth Offline Harness Suite](https://github.com/Alartist40/mazzaroth-harness).
 
-- Entry: `src/AcademyWorkspace.tsx`
-- Installable via Mazzaroth Launcher `manifest.json` updater.
+- Entry: `src/AstrolabeWorkspace.tsx`
+- Installable & SHA-256 updatable via Mazzaroth Launcher `manifest.json`.
